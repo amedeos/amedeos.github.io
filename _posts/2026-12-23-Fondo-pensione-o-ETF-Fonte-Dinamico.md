@@ -91,7 +91,7 @@ Abbiamo un solo passato, e un solo passato non basta per parlare di probabilità
 
 Due dettagli contano:
 
-- **Si pescano blocchi di 12 mesi consecutivi**, non mesi singoli. Le crisi durano, e mescolare i mesi uno a uno le spezzerebbe. Dodici è una via di mezzo: il distacco tra ETF e fondo tende a durare, e i blocchi più corti lo spezzano a favore del fondo. Con 30.000 € di RAL il fondo è davanti nel 66,6% dei percorsi con blocchi di 6 mesi, nel 64,3% con 12 e nel 61,6% con 24.
+- **Si pescano blocchi di 12 mesi consecutivi**, non mesi singoli. Le crisi durano, e mescolare i mesi uno a uno le spezzerebbe. Dodici è una via di mezzo: il distacco tra ETF e fondo tende a durare, e i blocchi più corti lo spezzano a favore del fondo. Con 30.000 € di RAL il fondo è davanti nel 66,6% dei percorsi con blocchi di 6 mesi, nel 64,3% con 12 e nel 61,6% con 24. Non servono 30 blocchi separati di storia: un blocco può partire da uno qualsiasi dei 311 mesi, e i blocchi possono sovrapporsi. Il limite vero è un altro: [25 anni di storia sono pochi](#quanto-conta-la-storia), qualunque sia la lunghezza dei blocchi.
 - **Ogni mese porta con sé tutto**: fondo, ETF e inflazione restano quelli dello stesso mese. Se crollano le azioni, crollano in entrambi i piani.
 
 <div class="pve" data-chart="percorso"><p>Grafico interattivo: serve JavaScript. Mostra quali mesi del 2001-2026 compongono un percorso simulato di 30 anni.</p></div>
