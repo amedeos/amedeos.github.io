@@ -1,0 +1,73 @@
+/* Styles of the interactive charts of the Fon.Te. post. Everything is scoped to .pve, so that
+   nothing leaks into the theme. Light colours only, like the theme. */
+.pve, .pve-tip {
+  --panel: #fff; --ink: #141312; --soft: #5c5752; --line: #d6d2cc; --grid: #e9e6e2; --axis: #b9b4ad;
+  --fund: #257de0; --world: #f47230; --acwi: #00b894;
+  --you: #6a4ce2; --state: #f2a600; --employer: #ee7fac; --gains: #008a17; --tax: #ec4647;
+}
+.pve {
+  color-scheme: light;
+  background: var(--panel); color: var(--ink);
+  border: 1px solid var(--line); border-radius: 6px;
+  padding: 18px; margin: 22px 0 26px;
+  font-size: 15px; line-height: 1.5;
+}
+.pve * { box-sizing: border-box; min-width: 0; }
+.pve .pve-title { font-size: 17px; font-weight: 600; line-height: 1.3; margin: 0 0 12px; }
+.pve p { margin: 0 0 10px; }
+.pve .pve-note { font-size: 13.5px; color: var(--soft); margin: 10px 0 0; }
+.pve .pve-big { font-size: 56px; font-weight: 700; line-height: 1; letter-spacing: -.02em; margin: 6px 0 4px; }
+
+/* Controls */
+.pve .pve-controls { display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: end; margin: 0 0 14px; }
+.pve .pve-slider { display: block; flex: 1 1 210px; }
+.pve .pve-slider span { display: flex; justify-content: space-between; gap: 10px; font-size: 14px; color: var(--soft); }
+.pve .pve-slider b { color: var(--ink); white-space: nowrap; }
+.pve input[type=range] { display: block; width: 100%; height: 34px; margin: 0; accent-color: var(--ink); }
+.pve .pve-choice { border: 0; margin: 0; padding: 0; }
+.pve .pve-choice legend { padding: 0; margin-bottom: 4px; font-size: 14px; color: var(--soft); }
+.pve .pve-choice div { display: flex; flex-wrap: wrap; gap: 4px; }
+.pve .pve-choice label { position: relative; }
+.pve .pve-choice input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.pve .pve-choice span { display: grid; place-items: center; min-height: 40px; padding: 0 12px; border: 1px solid var(--line); border-radius: 4px; font-size: 14px; }
+.pve .pve-choice input:checked + span { background: var(--ink); border-color: var(--ink); color: #fff; font-weight: 600; }
+.pve button { font: inherit; font-weight: 600; min-height: 40px; padding: 0 16px; border: 1px solid var(--ink); border-radius: 4px; background: var(--ink); color: #fff; cursor: pointer; }
+.pve input[type=range]:focus-visible, .pve .pve-choice input:focus-visible + span, .pve button:focus-visible,
+.pve summary:focus-visible, .pve svg:focus-visible { outline: 3px solid var(--fund); outline-offset: 2px; }
+
+/* Charts */
+.pve svg { display: block; width: 100%; overflow: visible; }
+/* A sideways drag reads the line charts; up and down still scrolls the page. */
+.pve svg[tabindex] { touch-action: pan-y pinch-zoom; }
+.pve svg text { font-size: 12.5px; fill: var(--soft); }
+.pve svg text.v { fill: var(--ink); font-weight: 600; }
+.pve .pve-legend { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 13.5px; color: var(--soft); margin: 0 0 8px; }
+.pve .pve-legend i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; }
+.pve .pve-legend i.line { height: 3px; width: 18px; vertical-align: middle; }
+.pve .pve-bar { display: flex; gap: 2px; height: 28px; margin: 3px 0 12px; }
+.pve .pve-bar div { border-radius: 4px; font-size: 13px; font-weight: 600; line-height: 28px; padding-left: 8px; white-space: nowrap; }
+
+/* Tables: undo the theme's borders and stripes */
+.pve details { margin-top: 10px; font-size: 14px; }
+.pve summary { cursor: pointer; color: var(--soft); min-height: 30px; }
+.pve .pve-scroll { overflow-x: auto; }
+.pve table { width: 100%; margin: 0; border: 0; border-collapse: collapse; font-size: 13.5px; color: var(--ink); }
+.pve table tr:nth-child(even), .pve table tr { background: transparent; }
+.pve th, .pve td { padding: 6px 8px; border: 0; border-bottom: 1px solid var(--line); text-align: right; white-space: nowrap; background: transparent; font-variant-numeric: tabular-nums; }
+.pve th { font-weight: 600; border-bottom: 2px solid var(--ink); }
+.pve th:first-child, .pve td:first-child { text-align: left; }
+.pve table.pve-matrix th, .pve table.pve-matrix td { text-align: center; height: 38px; padding: 0 2px; border: 2px solid var(--panel); }
+.pve table.pve-matrix th { color: var(--soft); }
+
+.pve-tip { position: fixed; z-index: 9; display: none; pointer-events: none; max-width: 280px; padding: 8px 11px; border-radius: 4px; background: #141312; color: #fff; font-size: 13.5px; line-height: 1.45; }
+.pve-tip i { display: inline-block; width: 14px; height: 3px; margin-right: 7px; vertical-align: middle; }
+.pve-tip b { margin-right: 6px; }
+
+/* The tables of the text: on a phone they scroll instead of widening the page. */
+@media (max-width: 600px) {
+  .post-content > table { display: block; overflow-x: auto; font-size: 14px; }
+  .pve { padding: 14px 12px; }
+  .pve .pve-big { font-size: 46px; }
+  .pve th, .pve td { padding: 6px 5px; }
+  .pve table.pve-matrix { font-size: 12.5px; }
+}
