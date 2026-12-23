@@ -55,7 +55,7 @@ Al 23 dicembre 2026 non ho trovato notizie sull'esito della selezione. Il docume
 
 Confrontare 5.300 € nel fondo con 5.300 € nell'ETF sarebbe sbagliato, perché i primi non li paghi tutti tu:
 
-- il **datore di lavoro** versa l'1,55% della retribuzione utile per il TFR, che qui approssimo con la RAL. Lo fa solo se tu versi almeno lo 0,55% e destini al fondo almeno metà del TFR ([Nota informativa](https://www.fondofonte.it/wp-content/uploads/2026/10/PARTE-I-INFORMAZIONI-CHIAVE-PER-ADERENTE-1.pdf), pagina 14 del PDF). Le quote sono quelle del terziario: controlla il tuo contratto;
+- il **datore di lavoro** versa l'1,55% della retribuzione utile per il TFR, che qui approssimo con la RAL. Lo fa solo se tu versi almeno lo 0,55% e destini al fondo anche il TFR ([Nota informativa](https://www.fondofonte.it/wp-content/uploads/2026/10/PARTE-I-INFORMAZIONI-CHIAVE-PER-ADERENTE-1.pdf), pagina 14 del PDF). Le quote sono quelle del terziario: controlla il tuo contratto;
 - quello che versi tu si **deduce dal reddito**, fino a 5.300 € l'anno contributo del datore compreso ([Documento sul regime fiscale](https://www.fondofonte.it/wp-content/uploads/2026/01/DOCUMENTO-SUL-REGIME-FISCALE_luglio-2026-DEF.pdf)), e lo Stato ti restituisce l'IRPEF su quella cifra.
 
 Quello che resta è il tuo **costo netto**, ed è esattamente la somma che la simulazione mette nell'ETF. Muovi il cursore sulla tua RAL:
@@ -151,7 +151,7 @@ Prova a portare il contributo del datore a 0%. Dopo 30 anni, con 30.000 € di R
 
 Non è un caso teorico. Il contributo del datore si ottiene già versando il minimo, lo 0,55%: ogni euro oltre quella soglia gode della deduzione, ma non porta altri soldi del datore. Conviene quindi separare due decisioni:
 
-- **Il minimo per avere il datore.** Con 30.000 € di RAL versi 165 € l'anno, 127 € al netto dell'IRPEF, e nel fondo ne entrano 630. È la parte più conveniente, ma porta con sé almeno metà del TFR, che questo confronto non conta.
+- **Il minimo per avere il datore.** Con 30.000 € di RAL versi 165 € l'anno, 127 € al netto dell'IRPEF, e nel fondo ne entrano 630. È la parte più conveniente, ma porta con sé anche il TFR, che questo confronto non conta.
 - **Tutto il resto.** Qui decidono la tua aliquota IRPEF, quanto rischio vuoi e quando ti serviranno i soldi. Su 30 anni, con un'aliquota del 23% è quasi testa o croce, con il 43% il fondo resta favorito.
 
 ## Quanto contano le ipotesi
@@ -184,7 +184,7 @@ Venticinque anni sono pochi per parlare di 30 anni di futuro. Il 64,3% quindi no
 ## Cosa il modello non dice
 
 - **La liquidità.** Un ETF si vende quando vuoi. Il fondo è vincolato fino alla pensione, salvo anticipazioni e riscatti. Nessuna percentuale qui sopra dà un prezzo a questa differenza.
-- **Il TFR** è escluso da entrambi i lati, ma non è una scelta separata: per avere il contributo del datore devi destinarne al fondo almeno metà. Quella parte rende quanto il fondo, invece della rivalutazione di legge del TFR lasciato in azienda. Può andare meglio o peggio, e qui non è calcolato.
+- **Il TFR** è escluso da entrambi i lati, ma non è una scelta separata: per avere il contributo del datore devi destinare al fondo anche quello. Da lì in poi rende quanto il fondo, invece della rivalutazione di legge del TFR lasciato in azienda. Può andare meglio o peggio, e qui non è calcolato. Chi è assunto dal 1° luglio 2026 e non sceglie entro 60 giorni viene iscritto in automatico, con tutto il TFR ([guida di Fon.Te.](https://www.fondofonte.it/adesione/guida-adesione-automatica/)).
 - **Come si incassa.** Il calcolo suppone di chiudere tutto in un giorno. I limiti alla quota in capitale, la rendita e le anticipazioni non sono modellati.
 - **La tua carriera.** RAL e versamento restano fermi per 30 anni, anche in termini nominali.
 - **Le stime sul 21,5% del fondo**, troppo ottimistiche in una crisi come il 2008.
@@ -194,7 +194,7 @@ Venticinque anni sono pochi per parlare di 30 anni di futuro. Il 64,3% quindi no
 
 ## In sintesi
 
-1. **Sul versamento minimo il vantaggio più forte è il contributo del datore**: con 30.000 € di RAL, 127 € netti ne portano 465. Si ottiene versando almeno lo 0,55% e destinando al fondo almeno metà del TFR. Sui 5.300 € interi pesa di più l'IRPEF risparmiata, fino a circa 103.000 € di RAL.
+1. **Sul versamento minimo il vantaggio più forte è il contributo del datore**: con 30.000 € di RAL, 127 € netti ne portano 465. Si ottiene versando almeno lo 0,55% e destinando al fondo anche il TFR. Sui 5.300 € interi pesa di più l'IRPEF risparmiata, fino a circa 103.000 € di RAL.
 2. **Oltre il minimo dipende dall'aliquota.** Più è alta, più la deduzione favorisce il fondo.
 3. **L'ETF ha più potenziale e più rischio**, e in più è liquido.
 4. **La nuova composizione non è ancora in vigore.** Se i mandati definitivi saranno diversi, il calcolo andrà rifatto.
