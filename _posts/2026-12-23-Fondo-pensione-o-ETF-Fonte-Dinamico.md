@@ -7,9 +7,9 @@ description: "Un milione di futuri simulati per confrontare Fon.Te. Dinamico, co
 categories: [FIRE]
 tags: [fondo-pensione, fonte, etf, monte-carlo, bootstrap, statistics, investing, italy]
 ---
-*In short, for English readers: is it better for an Italian employee to pay into a pension fund or into a world equity ETF, at the same net cost? I simulated one million 30-year futures for Fon.Te. Dinamico, using the asset mix of its 2025 call for managers. After taxes the fund ends ahead of an MSCI World ETF in 64% of them at a gross salary of 30,000 euros, and in 93% at 60,000. The edge comes from the employer and from the taxman, not from the markets. The post is in Italian, because its readers are Italian employees; the [code](https://github.com/amedeos/pension-vs-etf) is documented in English.*
+*In short, for English readers: is it better for an Italian employee to pay into a pension fund or into a world equity ETF, at the same net cost? I simulated one million 30-year futures for Fon.Te. Dinamico, using the asset mix of its 2025 call for managers. After taxes the fund ends ahead of an MSCI World ETF in 64% of them at a gross salary of 30,000 euros, and in 93% at 60,000. The result depends heavily on the years of history used. The edge comes from the employer and from the taxman, not from the markets. The post is in Italian, because its readers are Italian employees; the [code](https://github.com/amedeos/pension-vs-etf) is documented in English.*
 
-**Attenzione:** questa è una **simulazione sul passato** (2001-2026), non una previsione né una consulenza finanziaria. Riguarda una composizione del fondo **possibile, non ancora in vigore**. Io sono iscritto a Fon.Te.
+**Attenzione:** questa è una **simulazione sul passato** (2001-2026), non una previsione né una consulenza finanziaria. Riguarda una composizione del fondo **possibile, non ancora in vigore**. Personalmente sono iscritto a Fon.Te. con il comparto Dinamico, e questo potrebbe intrinsecamente creare un bias da parte mia.
 
 <link rel="stylesheet" href="/files/pension-vs-etf/charts.css">
 
@@ -29,6 +29,8 @@ Dopo 30 anni, tasse finali comprese, il fondo è davanti a un ETF MSCI World in 
 | 60.000 € | 5.300 € | 2.491 € | 93,3% |
 | 100.000 € | 5.300 € | 2.138 € | 97,3% |
 
+**Queste percentuali sono un ordine di grandezza, non una previsione.** Dipendono molto dal periodo storico usato: con 30.000 € di RAL, togliendo cinque anni di storia alla volta, si va dal 25% all'88%. Con 60.000 € il fondo resta favorito in ogni prova ([qui i dettagli](#quanto-conta-la-storia)).
+
 La spinta non viene dai mercati: un ETF tutto azionario, in media, rende di più. Viene dal **contributo del datore**, dall'**IRPEF risparmiata** e dalle **tasse più leggere all'uscita**. Senza il datore il vantaggio cala molto, come si vede [più avanti](#senza-il-datore). Se vuoi provare subito i tuoi numeri, vai a [Il tuo caso](#il-tuo-caso).
 
 ## La premessa: una composizione possibile, non certa
@@ -44,7 +46,7 @@ Il 24 luglio 2025 Fon.Te. ha pubblicato un [bando per scegliere i nuovi gestori]
 **Non è detto che il fondo diventi così.** Ci sono almeno tre motivi di cautela:
 
 - **La data continua a spostarsi.** A luglio 2026 il fondo indicava il **30 novembre 2026** come ultimo giorno dei mandati attuali, quelli che seguono il benchmark di oggi. Il [Documento sulla politica di investimento del 17 novembre 2026](https://fondofonte.it/wp-content/uploads/2025/03/FonTe-DPI-Novembre-2026.pdf) (pagina 38 del PDF) riporta quella data e la rinvia al **31 marzo 2027**. È la quinta proroga: la prima scadenza era il 31 ottobre 2024.
-- **Il bando parla di caratteristiche "indicative"** e lascia al Consiglio di Amministrazione la facoltà di modificarle alla firma dei contratti (pagina 3).
+- **Il bando lascia spazio a modifiche.** Definisce "indicative" le caratteristiche dei mandati, "ferma restando la facoltà del Consiglio di Amministrazione di apportare modifiche in sede di stipula delle relative Convenzioni", cioè dei contratti con i gestori ([pagina 3 del bando](https://fondofonte.it/wp-content/uploads/2025/07/Fondo-Fon.Te_.-_-PUBBLICA-SOLLECITAZIONE-DI-OFFERTE-PER-SELEZIONE-GESTORI_Lug-25.pdf#page=3)).
 - **Una parte resta fuori.** Il bando prevede anche un mandato "Multicomparto", pensato per gli investimenti nei mercati privati: circa 110 milioni per il Dinamico, contro i circa 540 dei tre mandati che ho simulato.
 
 Al 23 dicembre 2026 non ho trovato notizie sull'esito della selezione. Il documento in vigore è sempre nella pagina [Documenti del Fondo](https://www.fondofonte.it/documenti-del-fondo/).
@@ -89,7 +91,7 @@ Abbiamo un solo passato, e un solo passato non basta per parlare di probabilità
 
 Due dettagli contano:
 
-- **Si pescano blocchi di 12 mesi consecutivi**, non mesi singoli. Le crisi durano, e mescolare i mesi uno a uno le spezzerebbe.
+- **Si pescano blocchi di 12 mesi consecutivi**, non mesi singoli. Le crisi durano, e mescolare i mesi uno a uno le spezzerebbe. Dodici è una via di mezzo: il distacco tra ETF e fondo tende a durare, e i blocchi più corti lo spezzano a favore del fondo. Con 30.000 € di RAL il fondo è davanti nel 66,6% dei percorsi con blocchi di 6 mesi, nel 64,3% con 12 e nel 61,6% con 24.
 - **Ogni mese porta con sé tutto**: fondo, ETF e inflazione restano quelli dello stesso mese. Se crollano le azioni, crollano in entrambi i piani.
 
 <div class="pve" data-chart="percorso"><p>Grafico interattivo: serve JavaScript. Mostra quali mesi del 2001-2026 compongono un percorso simulato di 30 anni.</p></div>
@@ -158,7 +160,24 @@ Ho rifatto la simulazione cambiando un'ipotesi alla volta:
 
 <div class="pve" data-chart="varianti"><img src="/images/pension-vs-etf/12_sensitivity.png" alt="Quota di percorsi con il fondo davanti dopo 30 anni nelle cinque varianti, per tre RAL (etichette in inglese)"></div>
 
-Con 30.000 € di RAL si va dal 61,5% al 66,6%: il quadro non cambia. Nessuna variante, però, mette alla prova l'ipotesi più forte, cioè che i mercati renderanno come nel 2001-2026. Per quella puoi scegliere tu i rendimenti:
+Con 30.000 € di RAL si va dal 61,5% al 66,6%: il quadro non cambia. Nessuna di queste varianti, però, mette alla prova l'ipotesi più forte, cioè che i mercati renderanno come nel 2001-2026.
+
+### Quanto conta la storia {#quanto-conta-la-storia}
+
+Ho rifatto la simulazione togliendo dalla storia cinque anni alla volta. Ecco in quanti percorsi il fondo è davanti a un ETF MSCI World dopo 30 anni, tasse finali comprese:
+
+| Storia usata | RAL 30.000 € | RAL 40.000 € | RAL 60.000 € |
+|-----|------:|------:|------:|
+| **Tutta, 2001-2026** | **64,3%** | **80,4%** | **93,3%** |
+| Senza 2001-2005 | 24,9% | 44,9% | 72,0% |
+| Senza 2006-2010 | 38,2% | 58,3% | 81,5% |
+| Senza 2011-2015 | 78,3% | 89,6% | 97,0% |
+| Senza 2016-2020 | 70,3% | 84,1% | 94,6% |
+| Senza 2021-2025 | 87,6% | 95,1% | 99,0% |
+
+Nel 2001-2005 e nel 2006-2010 le azioni mondiali, in euro, hanno perso valore. Senza uno di quei periodi l'ETF migliora, e con 30.000 € di RAL diventa lui il favorito. Senza il 2021-2025, molto buono per le azioni, succede il contrario. Con 60.000 € il fondo resta sempre favorito, perché IRPEF risparmiata e datore gli danno un vantaggio di partenza più grande.
+
+Venticinque anni sono pochi per parlare di 30 anni di futuro. Il 64,3% quindi non è la probabilità che il fondo vinca: è la quota di percorsi in cui vince se i mercati di domani sono fatti con i pezzi di questo passato. Per provare mercati diversi, scegli tu i rendimenti:
 
 <div class="pve" data-chart="laboratorio"><p>Grafico interattivo: serve JavaScript. Calcola i due piani con rendimenti annui costanti scelti da te.</p></div>
 
