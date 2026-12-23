@@ -26,6 +26,9 @@ github_username:  amedeos
 # Build settings
 markdown: kramdown
 theme: minima
+# Pages in the top menu: GitHub Pages also turns README files into pages.
+header_pages:
+  - about.md
 plugins:
   - jekyll-feed
   - jekyll-toc
