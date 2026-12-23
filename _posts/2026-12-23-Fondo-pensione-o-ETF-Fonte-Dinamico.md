@@ -20,6 +20,8 @@ tags: [fondo-pensione, fonte, etf, monte-carlo, bootstrap, statistics, investing
 
 Un dipendente del commercio può versare in Fon.Te., il fondo pensione di categoria, oppure comprare da solo un ETF azionario mondiale. Ho confrontato le due strade **a parità di costo netto**: nel fondo entrano 5.300 € l'anno, nell'ETF la cifra che quel versamento costa davvero al lavoratore. Poi ho contato in quanti futuri simulati vince il fondo.
 
+Tra i comparti di Fon.Te. ho scelto il **Dinamico** perché è quello con la maggiore componente azionaria: oggi il 60%, contro il 40% del Crescita e il 25% dello Sviluppo, mentre il Conservativo, che è garantito, ne ha pochissima ([Documento sulla politica di investimento](https://fondofonte.it/wp-content/uploads/2025/03/FonTe-DPI-Novembre-2026.pdf), pagine 20, 25 e 29 del PDF). È quindi il comparto più vicino a un ETF azionario, anche se una buona parte resta in obbligazioni.
+
 Dopo 30 anni, tasse finali comprese, il fondo è davanti a un ETF MSCI World in questa quota di percorsi:
 
 | RAL | Nel fondo, ogni anno | Nell'ETF, ogni anno | Fondo davanti |
